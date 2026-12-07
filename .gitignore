@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+epic-cache/
+.DS_Store
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pyc
